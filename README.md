@@ -58,6 +58,6 @@ This project was undertaken as a practical exercise to strengthen my data visual
 
 ## Dashboard Preview
 
-![MTN Customer Churn Analysis Dashboard](images/mtn-churn-dashboard.png)
+![MTN Customer Churn Analysis Dashboard](MTN dashboard-1.png)
 
 
