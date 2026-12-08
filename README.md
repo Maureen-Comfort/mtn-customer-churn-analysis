@@ -60,6 +60,4 @@ This project was undertaken as a practical exercise to strengthen my data visual
 
 ![MTN Customer Churn Analysis Dashboard](images/mtn-churn-dashboard.png)
 
-## Author
 
-Data Analytics Portfolio Project
